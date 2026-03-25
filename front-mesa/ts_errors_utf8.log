@@ -1,0 +1,7 @@
+﻿src/features/auth/LoginPage.tsx(1,10): error TS2305: Module '"react-hook-form"' has no exported member 'useForm'.
+src/features/casos/CasoDetailPage.tsx(16,10): error TS2305: Module '"react-hook-form"' has no exported member 'useForm'.
+src/features/casos/CasoFormPage.tsx(3,10): error TS2305: Module '"react-hook-form"' has no exported member 'useForm'.
+src/features/casos/CasoFormPage.tsx(100,38): error TS7006: Parameter 'data' implicitly has an 'any' type.
+src/features/seguridad/UsuariosPage.tsx(13,10): error TS2305: Module '"react-hook-form"' has no exported member 'useForm'.
+src/features/seguridad/UsuariosPage.tsx(193,64): error TS7006: Parameter 'd' implicitly has an 'any' type.
+src/features/seguridad/UsuariosPage.tsx(261,64): error TS7006: Parameter 'd' implicitly has an 'any' type.
